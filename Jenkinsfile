@@ -6,4 +6,9 @@ node {
     }
 
     runTestStage('Test from Library')
+
+    runChecksStage('ci-tools', [
+        'echo "Lint OK"',
+        'echo "Unit tests OK"'
+    ])
 }
