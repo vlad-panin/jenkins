@@ -1,13 +1,9 @@
 @Library('ci-tools') _
 
-pipeline {
-    agent any
-
-    stages {
-        stage('Greet') {
-            steps {
-                sayHello('Jenkins')
-            }
-        }
+node {
+    stage('Greet') {
+        sayHello('Jenkins')
     }
+
+    runTestStage('Test from Library')
 }
